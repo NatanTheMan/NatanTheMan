@@ -39,7 +39,7 @@ Currently focused on **Go and Typescript**, while deepening my knowledge of soft
 
 ### Mobile
 
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=flutter" alt="Tools">
 </p>
 
