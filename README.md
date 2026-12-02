@@ -19,28 +19,28 @@ Currently focused on **Go and Typescript**, while deepening my knowledge of soft
 
 ## Tech Stack
 
-### Languages
+### Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=go,rust,typescript" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=go,typescript" alt="Languages">
 </p>
 
-### Frameworks
+### Frontend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,vue,nextjs" alt="Frameworks">
+  <img src="https://skillicons.dev/icons?i=react,vue" alt="Frameworks">
 </p>
 
-### Backend & Databases
+### Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=bun,go,actix,postgres,sqlite,docker" alt="Backend and databases">
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mariadb" alt="Backend and databases">
 </p>
 
-### Tools & Environment
+### Mobile
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,git,github,docker,neovim,arch,postman" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=flutter" alt="Tools">
 </p>
 
 ---
