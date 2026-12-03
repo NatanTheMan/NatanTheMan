@@ -22,7 +22,7 @@ Currently focused on **Go and Typescript**, while deepening my knowledge of soft
 ### Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=go,typescript" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=go,typescript,java" alt="Languages">
 </p>
 
 ### Frontend
@@ -34,7 +34,7 @@ Currently focused on **Go and Typescript**, while deepening my knowledge of soft
 ### Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mariadb" alt="Backend and databases">
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,mysql" alt="Backend and databases">
 </p>
 
 ### Mobile
