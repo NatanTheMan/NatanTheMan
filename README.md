@@ -1,6 +1,6 @@
 # Natan
 
-### Backend Developer · Go & Typescript
+## Fullstack Developer
 
 <p align="left">
   <a href="https://github.com/NatanTheMan">
@@ -64,8 +64,6 @@ Currently focused on **Go and Typescript**, while deepening my knowledge of soft
     </td>
   </tr>
 </table>
-
-<img src="https://streak-stats.demolab.com?user=NatanTheMan&theme=dark&hide_border=true&background=0D1117&stroke=39D353&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=c9d1d9&dates=8b949e" width="70%" alt="GitHub streak stats"/>
 
 <p align="center">
   <img
