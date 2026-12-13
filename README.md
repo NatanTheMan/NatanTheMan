@@ -22,7 +22,7 @@ Currently focused on **Go and Typescript**, while deepening my knowledge of soft
 ### Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=go,typescript,java" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=go,typescript,java,csharp" alt="Languages">
 </p>
 
 ### Frontend
